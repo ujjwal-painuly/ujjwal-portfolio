@@ -1,15 +1,19 @@
 # Hey, I'm Ujjwal Painuly 👋
 
-### Software Developer | Java & DSA | Backend / Full-Stack Development
+### Software Developer · Java & DSA · Backend / Full-Stack Development
 
-I enjoy solving algorithmic problems, understanding how systems work, and turning ideas into practical software. My current focus is strengthening my Java and computer-science fundamentals while building web applications with clean APIs, reliable data handling, and useful user experiences.
+I enjoy solving algorithmic problems, understanding how systems work, and turning ideas into practical software. I focus on strengthening my Java and computer-science fundamentals while building web applications with clean APIs, reliable data handling, and useful user experiences.
 
 <p align="left">
   <a href="https://ujjwal-painuly.github.io/ujjwal-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/code-with-ujjwal-83828a352/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://leetcode.com/u/code_with_ujjwal26/"><img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
-  <a href="https://codeforces.com/profile/UjjwalPainuly"><img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>
-  <a href="https://www.geeksforgeeks.org/profile/ayushpainum7c"><img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"></a>
+  <a href="mailto:ujjwal.painuly.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<p align="left">
+  <a href="https://leetcode.com/u/code_with_ujjwal26/"><img src="https://img.shields.io/badge/LeetCode-View%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+  <a href="https://codeforces.com/profile/UjjwalPainuly"><img src="https://img.shields.io/badge/Codeforces-View%20Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>
+  <a href="https://www.geeksforgeeks.org/profile/ayushpainum7c"><img src="https://img.shields.io/badge/GeeksforGeeks-View%20Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"></a>
   <a href="https://www.youtube.com/@Ujjwalpainuly09"><img src="https://img.shields.io/badge/YouTube-Code%20With%20Ujjwal-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
@@ -19,59 +23,52 @@ I enjoy solving algorithmic problems, understanding how systems work, and turnin
 
 - 💻 Software developer focused on Java, problem-solving, and backend engineering.
 - ☕ Java is my primary language for Data Structures & Algorithms practice.
-- 📈 Solved **700+ coding problems** through LeetCode and hands-on practice in VS Code, strengthening my understanding of algorithms, data structures, and problem-solving patterns.
-- 🧠 Interested in problem-solving, algorithm design, complexity analysis, and core computer-science concepts.
-- 🌐 Building full-stack applications and learning how frontend, backend, APIs, and databases work together.
-- 🛠️ I value readable code, meaningful testing, honest documentation, and understanding the reasoning behind a solution.
+- 🧩 Solved **700+ coding problems** through LeetCode and hands-on practice in VS Code.
+- 🌐 Build full-stack applications and explore how frontend, backend, APIs, and databases work together.
+- 🧠 Interested in algorithms, complexity analysis, system fundamentals, and practical software design.
 - 🎯 Working toward software developer / software engineer opportunities.
 
-## 🔗 Quick Links
+## 🧑‍💻 Coding Profiles
 
-| Platform | Link |
+I practise problem-solving across multiple platforms. Visit the profiles below to explore my submissions and progress.
+
+| Platform | Profile |
 |---|---|
-| Portfolio website | [Open portfolio](https://ujjwal-painuly.github.io/ujjwal-portfolio/) |
-| Interactive DSA roadmap / DSA Universe | [Launch app — 443-problem roadmap, Graph Lab and 3D architecture](https://ujjwal-painuly.github.io/ujjwal-portfolio/dsa-lab/) |
-| LinkedIn | [Code With Ujjwal](https://www.linkedin.com/in/code-with-ujjwal-83828a352/) |
-| LeetCode | [@code_with_ujjwal26](https://leetcode.com/u/code_with_ujjwal26/) |
-| YouTube | [Code With Ujjwal](https://www.youtube.com/@Ujjwalpainuly09) |
-| GitHub repositories | [Browse all repositories](https://github.com/ujjwal-painuly?tab=repositories) |
+| **LeetCode** | [@code_with_ujjwal26](https://leetcode.com/u/code_with_ujjwal26/) |
+| **Codeforces** | [@UjjwalPainuly](https://codeforces.com/profile/UjjwalPainuly) |
+| **GeeksforGeeks** | [@ayushpainum7c](https://www.geeksforgeeks.org/profile/ayushpainum7c) |
 
-## 🧩 Data Structures & Algorithms
+## 🧠 Data Structures & Algorithms
 
-I practise DSA mainly in Java, focusing on understanding patterns instead of memorising solutions. I have solved **700+ problems across LeetCode and VS Code-based practice**, with an emphasis on writing, testing, and refining solutions independently.
+I practise DSA mainly in Java, focusing on understanding patterns instead of memorising solutions.
 
-- **Foundations:** Arrays, Strings, Hashing, Sorting, Searching, Binary Search, Two Pointers, Sliding Window.
-- **Linear data structures:** Linked Lists, Stacks, Queues, Deques.
-- **Trees:** Binary Trees, BSTs, traversals, recursion, and tree patterns.
-- **Graphs:** BFS, DFS, connected components, shortest paths, topological sorting, Union-Find / DSU, and minimum spanning trees.
-- **Dynamic Programming:** Memoization, tabulation, state transitions, space optimisation, and advanced DP patterns.
-- **Backtracking:** Recursion trees, pruning, constraint handling, and combinatorial search.
+- **Core:** Arrays, Strings, Hashing, Sorting, Searching, Binary Search
+- **Problem-solving patterns:** Two Pointers, Sliding Window, Prefix Sums, Recursion, Backtracking
+- **Linear data structures:** Linked Lists, Stacks, Queues, Deques
+- **Trees:** Binary Trees, BSTs, Traversals
+- **Graphs:** BFS, DFS, Shortest Paths, Topological Sorting, DSU, Minimum Spanning Trees
+- **Dynamic Programming:** Memoization, Tabulation, State Transitions, Space Optimisation
 
-### DSA practice links
+### DSA resources
 
 - [Interactive DSA Roadmap — 443 problems](https://ujjwal-painuly.github.io/ujjwal-portfolio/#roadmap)
-- [Advanced Java DSA repository](https://github.com/ujjwal-painuly/advanced-java-dsa)
-- [Java DSA Practice repository](https://github.com/ujjwal-painuly/java-dsa-practice)
+- [Advanced Java DSA](https://github.com/ujjwal-painuly/advanced-java-dsa)
+- [Java DSA Practice](https://github.com/ujjwal-painuly/java-dsa-practice)
+- [LeetCode solutions](https://github.com/ujjwal-painuly/leetcode-solutions)
 
 ## 🚀 Featured Projects
 
-> **Recruiter quick view:** Start with [OpenIssue](https://github.com/ujjwal-painuly/openissue-backend) for backend/API work and [CivicFix](https://github.com/ujjwal-painuly/civicfix) for full-stack development and algorithmic planning. Each project README includes setup instructions, scope, and limitations.
+### 1. OpenIssue — Repository Issue Tracking API
 
-### 1. OpenIssue — Repository Issue Tracking & Collaboration API
+A backend API for repository issue tracking and collaboration.
 
-A backend API for repository issue tracking and collaboration, associated with Ctrl + Build Hackathon at Chandigarh University (April 2026).
+- Authentication with bcrypt password hashing and JWT access tokens.
+- Private/public repositories, ownership, and member access.
+- Issue creation, priorities, statuses, labels, assignment, search, filtering, and pagination.
+- Comments with author/owner permission checks and dashboard summaries.
+- **Stack:** Node.js, Express.js, MongoDB/Mongoose, Zod.
 
-- Account registration and login with bcrypt password hashing and signed JWT access tokens.
-- Private/public repositories, ownership and member access.
-- Issue creation, priorities, statuses, labels, assignment, search, filters, and pagination.
-- Issue comments with author/owner permission checks and dashboard summaries.
-- Built with Node.js, Express, MongoDB/Mongoose, Zod, and baseline API security middleware.
-
-**Deployment:** [API homepage](https://openissue-backend-5zye.onrender.com/) · [Health check](https://openissue-backend-5zye.onrender.com/api/v1/health) · [API index](https://openissue-backend-5zye.onrender.com/api/v1) · [💻 Source Code](https://github.com/ujjwal-painuly/openissue-backend)
-
-*Hosted availability can change; use the health-check endpoint to verify it before a demo.*
-
-*This repository contains the backend API; the React frontend is not included in this repo.*
+**Links:** [Backend source code](https://github.com/ujjwal-painuly/openissue-backend) · [API health check](https://openissue-backend-5zye.onrender.com/api/v1/health)
 
 ### 2. CivicFix — Civic Issue Reporting & Repair Planner
 
@@ -79,74 +76,64 @@ A full-stack project exploring civic issue reporting and repair planning under b
 
 - Backend APIs for reports, account access, administrative workflows, and repair planning.
 - PostgreSQL for relational data and planning history; MongoDB for flexible issue reports.
-- Algorithmic planning experiments using Dijkstra shortest paths, 0/1 Knapsack DP, and Held–Karp bitmask DP for small stop sets.
+- Planning experiments using Dijkstra shortest paths, 0/1 Knapsack DP, and Held–Karp bitmask DP for small stop sets.
 - Integration tests and GitHub Actions checks.
+- **Stack:** Java, Spring Boot, React, PostgreSQL, MongoDB, graph and DP algorithms.
 
-**Deployment:** [Live app](https://civicfix-7q99.onrender.com) · [API health check](https://civicfix-7q99.onrender.com/api/health) · [💻 Source Code](https://github.com/ujjwal-painuly/civicfix)
-
-*The free service may cold-start after inactivity; use the health check before a demo.*
-
-*Portfolio prototype using fictional demo data; not an official civic service.*
+**Links:** [Source code](https://github.com/ujjwal-painuly/civicfix) · [Live app](https://civicfix-7q99.onrender.com) · [API health check](https://civicfix-7q99.onrender.com/api/health)
 
 ### 3. Ujjwal Music Player
 
 A responsive browser-based music player with playlist controls, track search, playback progress, and seeking.
 
-**[Open live frontend demo](https://ujjwal-painuly.github.io/ujjwal-music-player/)** · [💻 Source Code](https://github.com/ujjwal-painuly/ujjwal-music-player)
+**Links:** [Live demo](https://ujjwal-painuly.github.io/ujjwal-music-player/) · [Source code](https://github.com/ujjwal-painuly/ujjwal-music-player)
 
-*The public demo plays the bundled local tracks. Account features need a separately deployed API and are not enabled yet.*
+### 4. DSA Universe — Interactive DSA Workspace
 
-### 4. Advanced Java DSA
+An interactive workspace featuring a 443-question roadmap, Java algorithm library, graph visualizer, and 3D project architecture.
 
-A topic-organised repository for practising data structures, algorithms, and problem-solving patterns in Java.
+**Links:** [Launch DSA Universe](https://ujjwal-painuly.github.io/ujjwal-portfolio/dsa-lab/) · [Source code](https://github.com/ujjwal-painuly/ujjwal-portfolio/tree/main/portfolio/dsa-lab)
 
-**[📂 Explore Repository](https://github.com/ujjwal-painuly/advanced-java-dsa)**
-
-### 5. DSA Universe — Interactive DSA Workspace
-
-A separate interactive app featuring a 443-question roadmap, Java algorithm library, graph visualizer, and interactive 3D project architecture.
-
-**[Launch DSA Universe](https://ujjwal-painuly.github.io/ujjwal-portfolio/dsa-lab/)** · [Source Code](https://github.com/ujjwal-painuly/ujjwal-portfolio/tree/main/portfolio/dsa-lab)
-
-## 🏆 Hackathons & Coding Competitions
-
-- **Ctrl + Build Hackathon** — Chandigarh University (C Square Club), Participant, April 2026. Project: OpenIssue.
-- **ICC CodeClash 2026** — 139/150, Innoverse Coding Club, Chandigarh University (Uttar Pradesh).
+---
 
 ## 🧰 Technical Skills
 
-| Area | Technologies / Concepts |
+| Category | Technologies / Concepts |
 |---|---|
-| Programming | Java, C |
-| Frontend | HTML, CSS, JavaScript, React.js |
-| Backend | Node.js, Express.js, REST APIs, authentication |
-| Databases | PostgreSQL, MongoDB |
-| DSA | Arrays, Linked Lists, Trees, Graphs, Dynamic Programming, Backtracking |
-| Core CS | OOP, DBMS, Operating Systems, Computer Networks, Low-Level Design |
-| Tools | Git, GitHub, GitHub Actions, VS Code |
+| **Languages** | Java, C, C++ |
+| **Frontend** | HTML, CSS, JavaScript, React.js |
+| **Backend** | Node.js, Express.js, REST APIs, Authentication |
+| **Databases** | PostgreSQL, MongoDB |
+| **Computer Science** | OOP, DBMS, Operating Systems, Computer Networks |
+| **DSA** | Arrays, Linked Lists, Trees, Graphs, Dynamic Programming, Backtracking |
+| **Tools** | Git, GitHub, GitHub Actions, VS Code |
+
+## 🏆 Hackathons & Coding Competitions
+
+- **Ctrl + Build Hackathon** — Chandigarh University, April 2026. Project: OpenIssue.
+- **ICC CodeClash 2026** — Score: **139/150**, Chandigarh University (Uttar Pradesh).
 
 ## 📚 Current Learning Focus
 
-- Strengthen Java, OOP, DBMS, Operating Systems, and Computer Networks.
-- Improve independent problem-solving on unfamiliar DSA questions.
-- Build robust REST APIs, improve database design, and write meaningful tests.
-- Learn system design fundamentals and write clearer technical documentation.
+- Strengthening Java, OOP, DBMS, Operating Systems, and Computer Networks.
+- Improving independent problem-solving on unfamiliar DSA questions.
+- Building robust REST APIs, improving database design, and writing meaningful tests.
+- Learning system design fundamentals and writing clear technical documentation.
 
 ## 🎥 Code With Ujjwal
 
 I share my coding journey, DSA practice, problem-solving learnings, and software development projects.
 
-**[▶ Visit my YouTube channel](https://www.youtube.com/@Ujjwalpainuly09)**
-
-## 🤝 Connect With Me
-
-- **GitHub:** [ujjwal-painuly](https://github.com/ujjwal-painuly)
-- **LinkedIn:** [Code With Ujjwal](https://www.linkedin.com/in/code-with-ujjwal-83828a352/)
-- **LeetCode:** [@code_with_ujjwal26](https://leetcode.com/u/code_with_ujjwal26/)
-- **YouTube:** [Code With Ujjwal](https://www.youtube.com/@Ujjwalpainuly09)
-- **Portfolio:** [ujjwal-painuly.github.io](https://ujjwal-painuly.github.io/ujjwal-portfolio/)
+[Visit my YouTube channel](https://www.youtube.com/@Ujjwalpainuly09)
 
 ---
+
+## 🤝 Let's Connect
+
+- **Portfolio:** [ujjwal-painuly.github.io](https://ujjwal-painuly.github.io/ujjwal-portfolio/)
+- **GitHub:** [ujjwal-painuly](https://github.com/ujjwal-painuly)
+- **LinkedIn:** [Code With Ujjwal](https://www.linkedin.com/in/code-with-ujjwal-83828a352/)
+- **Email:** [ujjwal.painuly.dev@gmail.com](mailto:ujjwal.painuly.dev@gmail.com)
 
 <p align="center">
   <i>Understand the problem. Design the solution. Test the edge cases. Keep building.</i>
