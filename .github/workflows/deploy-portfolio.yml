@@ -43,7 +43,8 @@ jobs:
           const data = JSON.parse(appScript.slice(start + 11, end));
           assert.equal(data.tasks.length, 443, "Roadmap question count changed");
           assert.equal(data.advanced.length, 64, "Advanced Java file index changed");
-          assert.equal(data.leetcode.length, 53, "LeetCode file index changed");
+          assert.equal(data.leetcode.length, 63, "LeetCode file index changed");
+          assert.equal(new Set(data.leetcode).size, data.leetcode.length, "Duplicate LeetCode file paths");
           assert.equal(new Set(data.tasks.map((task) => task.id)).size, data.tasks.length, "Duplicate roadmap task IDs");
           console.log("Portfolio scripts and DSA workspace data are valid.");
           NODE
