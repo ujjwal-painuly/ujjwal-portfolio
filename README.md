@@ -78,7 +78,7 @@ A full-stack project exploring civic issue reporting and repair planning under b
 - PostgreSQL for relational data and planning history; MongoDB for flexible issue reports.
 - Planning experiments using Dijkstra shortest paths, 0/1 Knapsack DP, and Held–Karp bitmask DP for small stop sets.
 - Integration tests and GitHub Actions checks.
-- **Stack:** Java, Spring Boot, React, PostgreSQL, MongoDB, graph and DP algorithms.
+- **Stack:** Node.js, Express, PostgreSQL, MongoDB, vanilla JavaScript, graph and DP algorithms.
 
 **Links:** [Source code](https://github.com/ujjwal-painuly/civicfix) · [Live app](https://civicfix-7q99.onrender.com) · [API health check](https://civicfix-7q99.onrender.com/api/health)
 
