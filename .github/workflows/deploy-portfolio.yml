@@ -43,10 +43,10 @@ jobs:
           const data = JSON.parse(appScript.slice(start + 11, end));
           assert.equal(data.tasks.length, 443, "Roadmap question count changed");
           assert.equal(data.advanced.length, 64, "Advanced Java file index changed");
-          assert.equal(data.leetcode.length, 63, "LeetCode file index changed");
+          assert.equal(data.leetcode.length, 64, "LeetCode file index changed");
           assert.equal(new Set(data.leetcode).size, data.leetcode.length, "Duplicate LeetCode file paths");
-          assert.ok(html.includes('<div class="stat"><strong>63</strong><span>LEETCODE SOLUTIONS</span></div>'), "Visible LeetCode total is out of sync");
-          assert.ok(html.includes("63 tracked Java solution files"), "Code Library description is out of sync");
+          assert.ok(html.includes('<div class="stat"><strong>64</strong><span>LEETCODE SOLUTIONS</span></div>'), "Visible LeetCode total is out of sync");
+          assert.ok(html.includes("64 tracked Java solution files"), "Code Library description is out of sync");
           assert.ok(data.leetcode.every((path) => path.endsWith(".java")), "LeetCode library contains a non-Java path");
           assert.equal(new Set(data.tasks.map((task) => task.id)).size, data.tasks.length, "Duplicate roadmap task IDs");
           console.log("Portfolio scripts and DSA workspace data are valid.");
