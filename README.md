@@ -23,10 +23,15 @@ I enjoy solving algorithmic problems, understanding how systems work, and turnin
 
 - 💻 Software developer focused on Java, problem-solving, and backend engineering.
 - ☕ Java is my primary language for Data Structures & Algorithms practice.
-- 🧩 Solved **700+ coding problems** through LeetCode and hands-on practice in VS Code.
+- 🧩 Solved **800+ coding problems** across LeetCode, Codeforces, GeeksforGeeks and independent coding practice.
 - 🌐 Build full-stack applications and explore how frontend, backend, APIs, and databases work together.
 - 🧠 Interested in algorithms, complexity analysis, system fundamentals, and practical software design.
 - 🎯 Working toward software developer / software engineer opportunities.
+
+## 🎓 Education
+
+- **Bachelor of Computer Applications (BCA)** — Tula’s Institute, Dehradun (2023–2026)
+- **63.48% · First Division**
 
 ## 🧑‍💻 Coding Profiles
 
@@ -100,7 +105,7 @@ An interactive workspace featuring a 443-question roadmap, Java algorithm librar
 
 | Category | Technologies / Concepts |
 |---|---|
-| **Languages** | Java, C, C++ |
+| **Languages** | Java, C, JavaScript |
 | **Frontend** | HTML, CSS, JavaScript, React.js |
 | **Backend** | Node.js, Express.js, REST APIs, Authentication |
 | **Databases** | PostgreSQL, MongoDB |
