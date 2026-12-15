@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "portfolio/**"
+      - "3d-codefolio/**"
       - ".github/workflows/deploy-portfolio.yml"
   workflow_dispatch:
 
@@ -72,6 +73,11 @@ jobs:
           assert.equal(new Set(data.tasks.map((task) => task.id)).size, data.tasks.length, "Duplicate roadmap task IDs");
           console.log("Portfolio scripts and DSA workspace data are valid.");
           NODE
+
+      - name: Add 3D Codefolio to published site
+        run: |
+          mkdir -p portfolio/3d-codefolio
+          cp -R 3d-codefolio/. portfolio/3d-codefolio/
 
       - name: Upload portfolio site
         uses: actions/upload-pages-artifact@v5
