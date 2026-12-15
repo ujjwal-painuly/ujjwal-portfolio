@@ -143,3 +143,10 @@ I share my coding journey, DSA practice, problem-solving learnings, and software
 <p align="center">
   <i>Understand the problem. Design the solution. Test the edge cases. Keep building.</i>
 </p>
+
+
+## 🌌 3D Codefolio
+
+Explore the interactive 3D developer portfolio: **[Open 3D Codefolio](3d-codefolio/)** · [Source](3d-codefolio/index.html).
+
+It includes featured projects, technical skills, education, achievements, and direct links to LeetCode, Codeforces, GeeksforGeeks, GitHub, LinkedIn, and YouTube.
